@@ -6,6 +6,7 @@
 >
 > Get the paid version here:
 > - Agensi: https://www.agensi.io/skills/website-security-checker
+> - PromptBase: https://promptbase.com/skill/websitesecuritychecker
 
 Check a Vibe Coded Website for 38 Security Holes, in Plain Words
 
